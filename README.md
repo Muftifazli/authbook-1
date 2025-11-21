@@ -57,3 +57,46 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+**Library Management System — Laravel + Filament Admin Panel**
+==
+Nama: Mufti Fazli
+NPM: 4523210067
+==
+
+# 📚 Library Management – Filament Laravel
+
+Project ini merupakan implementasi **CRUD Library Management** menggunakan **Laravel + Filament Admin Panel**.
+Fitur yang dibuat mencakup:
+
+* Autentikasi Admin
+* Manajemen Author
+* Manajemen Books (Create, Read, Update, Delete)
+* Upload Cover Image
+* Pencarian (Search)
+* Filter Data
+* Seeder untuk data awal
+
+---
+
+## 🚀 Fitur Utama
+
+### ✔ Admin Panel Login
+
+Admin dapat login ke dashboard Filament.
+
+**Screenshot:** <img width="757" height="604" alt="image" src="https://github.com/user-attachments/assets/2c52d619-fc02-4bec-9844-0247ace891d9" />
+
+)
+
+
+---
+
+### ✔ Form Create Book
+
+Form untuk menambahkan buku baru, lengkap dengan upload cover.
+
+**Screenshot:** <img width="1267" height="639" alt="image" src="https://github.com/user-attachments/assets/4d0a7383-e521-4c69-9413-cea6c82c8df2" />
+
+)
+
